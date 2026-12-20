@@ -1,24 +1,23 @@
-# Hi there, I'm Igor!  👋
+# Igor Werneck
 
-🎓 **System Analysis and Development** – FIAP
+**Systems Analysis and Development | SENAC São Paulo**
 
-📚 Studying to become a **Full Stack Developer**.
+---
 
-👨‍💻 Curious about new technologies and motivated by challenges that involve **innovation and creativity**. 
+## About
 
+Systems Analysis and Development student at SENAC São Paulo, currently in the final stage of the degree.
 
+BI & Data Analysis Intern at the São Paulo Court of Justice (TJ-SP), working with data analysis, SQL, Python and Business Intelligence.
 
-## Languages ​​and tools I'm learning 
-<a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,ts,java,py,react,vue,tailwind,figma,mysql,spring&theme=dark" />
-  </a>
+Interested in software development, data engineering and technology, with a focus on continuous learning and building practical solutions.
 
-## Contact me on
+## Technologies & Tools
 
-<div> 
-  <a href = "mailto:igorwerneckk@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/igor-werneck/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+**Currently working with**
 
+`Python` `SQL` `MySQL` `Apache Superset`
 
+## Contact
 
+[LinkedIn](SEU_LINKEDIN) · [Email](mailto:SEU_EMAIL)

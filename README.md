@@ -1,10 +1,6 @@
-# Igor Werneck
+<img src="header.svg" alt="Igor Werneck - Systems Analysis and Development" width="100%">
 
-**Systems Analysis and Development | SENAC São Paulo**
-
----
-
-![Blue](https://img.shields.io/badge/-%20-287D8E?style=flat-square) **ABOUT**
+## • About
 
 Systems Analysis and Development student at SENAC São Paulo, currently in the final stage of the degree.
 
@@ -14,17 +10,15 @@ Interested in software development, data engineering and technology, with a focu
 
 ---
 
-![Green](https://img.shields.io/badge/-%20-4F8A72?style=flat-square) **TECHNOLOGIES & TOOLS**
+## • Technologies & Tools
 
-**Currently working with**
-
-![Python](https://img.shields.io/badge/Python-183B56?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-287D8E?style=flat-square&logo=databricks&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4F8A72?style=flat-square&logo=mysql&logoColor=white)
-![Apache Superset](https://img.shields.io/badge/Apache%20Superset-183B56?style=flat-square&logo=apachesuperset&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Apache Superset](https://img.shields.io/badge/Apache%20Superset-20A6C9?style=flat-square&logo=apache&logoColor=white)
 
 ---
 
-![Blue](https://img.shields.io/badge/-%20-287D8E?style=flat-square) **CONTACT**
+## • Contact
 
-[LinkedIn](SEU_LINKEDIN) · [Email](mailto:SEU_EMAIL)
+[LinkedIn ↗](COLE_SEU_LINK_AQUI) · [Email ↗](mailto:SEU_EMAIL_AQUI)

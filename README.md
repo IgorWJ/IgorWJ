@@ -21,4 +21,4 @@ Interested in software development, data engineering and technology, with a focu
 
 ## Contact
 
-[LinkedIn ↗](https://www.linkedin.com/in/igor-werneck/) · [Email ↗](igorwerneckk@gmail.com)
+[LinkedIn ↗](https://www.linkedin.com/in/igor-werneck/) · [Email ↗](mailto:igorwerneckk@gmail.com)

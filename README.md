@@ -1,6 +1,6 @@
 <img src="header.svg" alt="Igor Werneck - Systems Analysis and Development" width="100%">
 
-<img src="https://placehold.co/10x10/287D8E/287D8E.png" width="10" height="10" /> <strong>ABOUT</strong>
+## • About
 
 Systems Analysis and Development student at SENAC São Paulo, currently in the final stage of the degree.
 
@@ -21,4 +21,4 @@ Interested in software development, data engineering and technology, with a focu
 
 ## • Contact
 
-[LinkedIn ↗](https://www.linkedin.com/in/igor-werneck/) · [Email ↗](igorwerneckk@gmail.com)
+[LinkedIn ↗](COLE_SEU_LINK_AQUI) · [Email ↗](mailto:SEU_EMAIL_AQUI)

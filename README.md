@@ -16,7 +16,10 @@ Interested in software development, data engineering and technology, with a focu
 
 **Currently working with**
 
-`Python` `SQL` `MySQL` `Apache Superset`
+![Python](https://img.shields.io/badge/Python-183B56?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-287D8E?style=flat-square&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4F8A72?style=flat-square&logo=mysql&logoColor=white)
+![Apache Superset](https://img.shields.io/badge/Apache%20Superset-183B56?style=flat-square&logo=apachesuperset&logoColor=white)
 
 ## Contact
 
